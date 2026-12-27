@@ -1,0 +1,531 @@
+label,cell_type
+T,T/NK cell
+NK,T/NK cell
+T cell,T/NK cell
+NK cell,T/NK cell
+natural killer cell,T/NK cell
+T/NK cell,T/NK cell
+NK T cell,T/NK cell
+NKT cell,T/NK cell
+mature NK T cell,T/NK cell
+ILC,T/NK cell
+innate lymphoid cell,T/NK cell
+ILC1,T/NK cell
+ILC2,T/NK cell
+ILC3,T/NK cell
+CD4 T cell,T/NK cell
+CD4+ T cell,T/NK cell
+CD8 T cell,T/NK cell
+CD8+ T cell,T/NK cell
+CD4 T,T/NK cell
+CD8 T,T/NK cell
+naive CD4 T cell,T/NK cell
+naive CD8 T cell,T/NK cell
+memory CD4 T cell,T/NK cell
+memory CD8 T cell,T/NK cell
+naive CD4 T,T/NK cell
+memory CD4 T,T/NK cell
+naive T cell,T/NK cell
+memory T cell,T/NK cell
+effector T cell,T/NK cell
+cytotoxic T cell,T/NK cell
+helper T cell,T/NK cell
+regulatory T cell,T/NK cell
+Treg,T/NK cell
+MAIT cell,T/NK cell
+gamma-delta T cell,T/NK cell
+alpha-beta T cell,T/NK cell
+"CD4-positive, alpha-beta T cell",T/NK cell
+"CD8-positive, alpha-beta T cell",T/NK cell
+"naive thymus-derived CD4-positive, alpha-beta T cell",T/NK cell
+"naive thymus-derived CD8-positive, alpha-beta T cell",T/NK cell
+"effector memory CD4-positive, alpha-beta T cell",T/NK cell
+"effector memory CD8-positive, alpha-beta T cell",T/NK cell
+CD16+ NK cell,T/NK cell
+CD16- NK cell,T/NK cell
+CRTAM+ gamma-delta T cell,T/NK cell
+follicular helper T cell,T/NK cell
+memory CD4+ cytotoxic T cell,T/NK cell
+Tcm/Naive cytotoxic T cell,T/NK cell
+Tcm/Naive helper T cell,T/NK cell
+Tem/Effector helper T cell,T/NK cell
+Tem/Effector helper T cell PD1+,T/NK cell
+Tem/Temra cytotoxic T cell,T/NK cell
+Tem/Trm cytotoxic T cell,T/NK cell
+Trm cytotoxic T cell,T/NK cell
+type 1 helper T cell,T/NK cell
+type 17 helper T cell,T/NK cell
+T lymphocyte,T/NK cell
+CD4 naive,T/NK cell
+CD4 TCM,T/NK cell
+CD4 TEM,T/NK cell
+CD4 CTL,T/NK cell
+CD4 proliferating,T/NK cell
+CD8 naive,T/NK cell
+CD8 TCM,T/NK cell
+CD8 TEM,T/NK cell
+CD8 proliferating,T/NK cell
+dnT,T/NK cell
+gdT,T/NK cell
+MAIT,T/NK cell
+other T,T/NK cell
+NK CD56bright,T/NK cell
+NK proliferating,T/NK cell
+Th1,T/NK cell
+Th2,T/NK cell
+Th17,T/NK cell
+Tfh,T/NK cell
+CD4 memory T cell,T/NK cell
+CD8 effector T cell,T/NK cell
+CD4 helper T cell,T/NK cell
+CD8 cytotoxic T cell,T/NK cell
+mucosal-associated invariant T cell,T/NK cell
+"CD16-negative, CD56-bright natural killer cell, human",T/NK cell
+"CD16-positive, CD56-dim natural killer cell, human",T/NK cell
+"CD8-positive, alpha-beta memory T cell",T/NK cell
+"CD4-positive, alpha-beta memory T cell",T/NK cell
+"CD8-positive, alpha-beta cytotoxic T cell",T/NK cell
+"central memory CD4-positive, alpha-beta T cell",T/NK cell
+T follicular helper cell,T/NK cell
+CD4-positive helper T cell,T/NK cell
+immature innate lymphoid cell,T/NK cell
+"central memory CD8-positive, alpha-beta T cell",T/NK cell
+group 3 innate lymphoid cell,T/NK cell
+"activated CD4-positive, alpha-beta T cell",T/NK cell
+"CD8-positive, alpha-beta regulatory T cell",T/NK cell
+"CD4-positive, CD25-positive, alpha-beta regulatory T cell",T/NK cell
+"activated CD8-positive, alpha-beta T cell",T/NK cell
+naive regulatory T cell,T/NK cell
+exhausted T cell,T/NK cell
+"effector CD8-positive, alpha-beta T cell",T/NK cell
+T-helper 17 cell,T/NK cell
+mature gamma-delta T cell,T/NK cell
+memory regulatory T cell,T/NK cell
+"CD4-positive, alpha-beta cytotoxic T cell",T/NK cell
+memory CCR4-positive regulatory T cell,T/NK cell
+"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",T/NK cell
+cycling T cell,T/NK cell
+group 2 innate lymphoid cell,T/NK cell
+"effector CD4-positive, alpha-beta T cell",T/NK cell
+"decidual natural killer cell, human",T/NK cell
+"activated CD4-positive, alpha-beta T cell, human",T/NK cell
+mature alpha-beta T cell,T/NK cell
+natural T-regulatory cell,T/NK cell
+T-helper 2 cell,T/NK cell
+"group 3 innate lymphoid cell, human",T/NK cell
+"CD4-positive, alpha-beta memory T cell, CD45RO-positive",T/NK cell
+T-helper 1 cell,T/NK cell
+"CD8-positive, alpha-beta memory T cell, CD45RO-positive",T/NK cell
+"lung resident memory CD8-positive, alpha-beta T cell",T/NK cell
+"CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell",T/NK cell
+B,B cell
+B cell,B cell
+B lymphocyte,B cell
+naive B cell,B cell
+memory B cell,B cell
+age-associated B cell,B cell
+follicular B cell,B cell
+germinal center B cell,B cell
+transitional B cell,B cell
+B naive,B cell
+B intermediate,B cell
+B memory,B cell
+mature B cell,B cell
+transitional stage B cell,B cell
+class switched memory B cell,B cell
+unswitched memory B cell,B cell
+plasma,plasma cell
+plasma cell,plasma cell
+plasma B cell,plasma cell
+plasmablast,plasma cell
+IgA plasma cell,plasma cell
+IgG plasma cell,plasma cell
+IgM plasma cell,plasma cell
+IgA plasmablast,plasma cell
+IgG plasmablast,plasma cell
+myeloid,myeloid cell
+myeloid cell,myeloid cell
+myeloid leukocyte,myeloid cell
+monocyte,myeloid cell
+classical monocyte,myeloid cell
+non-classical monocyte,myeloid cell
+intermediate monocyte,myeloid cell
+CD14 monocyte,myeloid cell
+CD14+ monocyte,myeloid cell
+CD16 monocyte,myeloid cell
+CD16+ monocyte,myeloid cell
+FCGR3A+ monocyte,myeloid cell
+CD14+ Mono,myeloid cell
+FCGR3A+ Mono,myeloid cell
+macrophage,myeloid cell
+M1 macrophage,myeloid cell
+M2 macrophage,myeloid cell
+alveolar macrophage,myeloid cell
+intermediate macrophage,myeloid cell
+intestinal macrophage,myeloid cell
+erythrophagocytic macrophage,myeloid cell
+kidney-resident macrophage,myeloid cell
+Kupffer cell,myeloid cell
+microglia,myeloid cell
+microglial cell,myeloid cell
+Mono-mac,myeloid cell
+monocyte/macrophage,myeloid cell
+macrophage/monocyte,myeloid cell
+MNP,myeloid cell
+dendritic cell,myeloid cell
+DC,myeloid cell
+cDC,myeloid cell
+DC1,myeloid cell
+DC2,myeloid cell
+DC3,myeloid cell
+cDC1,myeloid cell
+cDC2,myeloid cell
+conventional dendritic cell,myeloid cell
+myeloid dendritic cell,myeloid cell
+CD1c-positive myeloid dendritic cell,myeloid cell
+migratory DC,myeloid cell
+CD14 mono,myeloid cell
+CD16 mono,myeloid cell
+mono,myeloid cell
+non-classical mono,myeloid cell
+classical mono,myeloid cell
+"dendritic cell, human",myeloid cell
+central nervous system macrophage,myeloid cell
+"CD14-low, CD16-positive monocyte",myeloid cell
+CD14-positive monocyte,myeloid cell
+CD141-positive myeloid dendritic cell,myeloid cell
+lung macrophage,myeloid cell
+"CD14-positive, CD16-negative classical monocyte",myeloid cell
+Langerhans cell,myeloid cell
+perivascular macrophage,myeloid cell
+lung interstitial macrophage,myeloid cell
+TREM2-positive macrophage,myeloid cell
+"CD14-positive, CD16-positive monocyte",myeloid cell
+MHC-II-positive classical monocyte,myeloid cell
+"myeloid dendritic cell, human",myeloid cell
+mature conventional dendritic cell,myeloid cell
+kidney interstitial alternatively activated macrophage,myeloid cell
+tissue-resident macrophage,myeloid cell
+gastrointestinal tract (lamina propria) macrophage,myeloid cell
+cycling macrophage,myeloid cell
+mature microglial cell,myeloid cell
+mononuclear phagocyte,myeloid cell
+neutrophil,myeloid cell
+mature neutrophil,myeloid cell
+mast,mast cell/basophil
+mast cell,mast cell/basophil
+basophil,mast cell/basophil
+mast cell/basophil,mast cell/basophil
+erythrocyte,erythroid cell
+erythroid,erythroid cell
+erythroid cell,erythroid cell
+red blood cell,erythroid cell
+RBC,erythroid cell
+erythroblast,erythroid cell
+early erythroid,erythroid cell
+mid erythroid,erythroid cell
+late erythroid,erythroid cell
+Eryth,erythroid cell
+erythroid lineage cell,erythroid cell
+platelet,platelet/megakaryocyte
+megakaryocyte,platelet/megakaryocyte
+megakaryocyte/platelet,platelet/megakaryocyte
+platelet/megakaryocyte,platelet/megakaryocyte
+thrombocyte,platelet/megakaryocyte
+endothelial,endothelial cell
+endothelial cell,endothelial cell
+endothelium,endothelial cell
+vascular endothelial cell,endothelial cell
+capillary endothelial cell,endothelial cell
+arterial endothelial cell,endothelial cell
+venous endothelial cell,endothelial cell
+lymphatic endothelial cell,endothelial cell
+endothelial cell of artery,endothelial cell
+vein endothelial cell,endothelial cell
+endothelial cell of lymphatic vessel,endothelial cell
+endothelial cell of vascular tree,endothelial cell
+endothelial cell of hepatic sinusoid,endothelial cell
+endothelial cell of periportal hepatic sinusoid,endothelial cell
+glomerular capillary endothelial cell,endothelial cell
+glomerular endothelial cell,endothelial cell
+retinal blood vessel endothelial cell,endothelial cell
+vasa recta ascending limb cell,endothelial cell
+vasa recta descending limb cell,endothelial cell
+EC,endothelial cell
+blood vessel endothelial cell,endothelial cell
+cardiac endothelial cell,endothelial cell
+endothelial cell of venule,endothelial cell
+endothelial cell of arteriole,endothelial cell
+endothelial stalk cell,endothelial cell
+cerebral cortex endothelial cell,endothelial cell
+endothelial tip cell,endothelial cell
+endothelial cell of uterus,endothelial cell
+gut endothelial cell,endothelial cell
+endothelial cell of pericentral hepatic sinusoid,endothelial cell
+pulmonary artery endothelial cell,endothelial cell
+pulmonary capillary endothelial cell,endothelial cell
+peritubular capillary endothelial cell,endothelial cell
+fenestrated endothelial cell,endothelial cell
+colon endothelial cell,endothelial cell
+endothelial cell of sinusoid,endothelial cell
+vein endothelial cell of respiratory system,endothelial cell
+fibroblast,fibroblast
+skin fibroblast,fibroblast
+dermal fibroblast,fibroblast
+pulmonary interstitial fibroblast,fibroblast
+cardiac fibroblast,fibroblast
+fibroblast of cardiac tissue,fibroblast
+kidney interstitial fibroblast,fibroblast
+fibroblast of lung,fibroblast
+bronchus fibroblast of lung,fibroblast
+alveolar adventitial fibroblast,fibroblast
+fibroblast of dermis,fibroblast
+alveolar type 1 fibroblast cell,fibroblast
+fibroblast of breast,fibroblast
+muscle fibroblast,fibroblast
+fibroblast of connective tissue of prostate,fibroblast
+pericyte,pericyte/smooth muscle
+smooth muscle,pericyte/smooth muscle
+smooth muscle cell,pericyte/smooth muscle
+vascular smooth muscle cell,pericyte/smooth muscle
+vascular associated smooth muscle cell,pericyte/smooth muscle
+bronchial smooth muscle cell,pericyte/smooth muscle
+mural cell,pericyte/smooth muscle
+pericyte/smooth muscle,pericyte/smooth muscle
+SMC,pericyte/smooth muscle
+VSMC,pericyte/smooth muscle
+blood vessel smooth muscle cell,pericyte/smooth muscle
+smooth muscle cell of the pulmonary artery,pericyte/smooth muscle
+tracheobronchial smooth muscle cell,pericyte/smooth muscle
+lung pericyte,pericyte/smooth muscle
+uterine smooth muscle cell,pericyte/smooth muscle
+enteric smooth muscle cell,pericyte/smooth muscle
+smooth muscle cell of prostate,pericyte/smooth muscle
+renal interstitial pericyte,pericyte/smooth muscle
+angiogenic pericyte,pericyte/smooth muscle
+skeletal muscle,skeletal muscle
+skeletal muscle cell,skeletal muscle
+skeletal muscle fiber,skeletal muscle
+myofiber,skeletal muscle
+myonuclei,skeletal muscle
+type I muscle cell,skeletal muscle
+type II muscle cell,skeletal muscle
+type IIa muscle cell,skeletal muscle
+fast muscle cell,skeletal muscle
+slow muscle cell,skeletal muscle
+adipocyte,adipocyte
+fat cell,adipocyte
+adipocyte of breast,adipocyte
+subcutaneous adipocyte,adipocyte
+adipocyte of omentum tissue,adipocyte
+adipocyte of epicardial fat of left ventricle,adipocyte
+epicardial adipocyte,adipocyte
+cardiomyocyte,cardiomyocyte
+cardiac muscle cell,cardiomyocyte
+regular atrial cardiac myocyte,cardiomyocyte
+regular ventricular cardiac myocyte,cardiomyocyte
+ventricular cardiac muscle cell,cardiomyocyte
+mesothelial cell,mesothelial cell
+mesothelium,mesothelial cell
+hepatocyte,hepatocyte
+centrilobular region hepatocyte,hepatocyte
+periportal region hepatocyte,hepatocyte
+midzonal region hepatocyte,hepatocyte
+cholangiocyte,cholangiocyte
+intrahepatic cholangiocyte,cholangiocyte
+pancreatic acinar cell,pancreatic acinar cell
+acinar cell of pancreas,pancreatic acinar cell
+pancreatic duct cell,pancreatic duct cell
+pancreatic ductal cell,pancreatic duct cell
+islet cell,pancreatic islet cell
+pancreatic islet cell,pancreatic islet cell
+pancreatic endocrine cell,pancreatic islet cell
+type B pancreatic cell,pancreatic islet cell
+pancreatic A cell,pancreatic islet cell
+pancreatic D cell,pancreatic islet cell
+pancreatic PP cell,pancreatic islet cell
+pancreatic epsilon cell,pancreatic islet cell
+pancreatic beta cell,pancreatic islet cell
+pancreatic alpha cell,pancreatic islet cell
+pancreatic delta cell,pancreatic islet cell
+alpha cell,pancreatic islet cell
+beta cell,pancreatic islet cell
+delta cell,pancreatic islet cell
+epsilon cell,pancreatic islet cell
+PP cell,pancreatic islet cell
+gamma cell,pancreatic islet cell
+proximal tubule,proximal tubule cell
+proximal tubule cell,proximal tubule cell
+epithelial cell of proximal tubule,proximal tubule cell
+kidney proximal convoluted tubule epithelial cell,proximal tubule cell
+epithelial cell of proximal tubule segment 1,proximal tubule cell
+epithelial cell of proximal tubule segment 3,proximal tubule cell
+loop of Henle,loop of Henle/distal tubule
+loop of Henle/distal tubule,loop of Henle/distal tubule
+distal convoluted tubule,loop of Henle/distal tubule
+distal convoluted tubule cell,loop of Henle/distal tubule
+kidney distal convoluted tubule epithelial cell,loop of Henle/distal tubule
+kidney loop of Henle thick ascending limb epithelial cell,loop of Henle/distal tubule
+thick ascending limb,loop of Henle/distal tubule
+kidney loop of Henle ascending limb epithelial cell,loop of Henle/distal tubule
+kidney loop of Henle epithelial cell,loop of Henle/distal tubule
+collecting duct,collecting duct cell
+collecting duct cell,collecting duct cell
+kidney collecting duct cell,collecting duct cell
+principal cell,collecting duct cell
+intercalated cell,collecting duct cell
+renal principal cell,collecting duct cell
+renal alpha-intercalated cell,collecting duct cell
+renal beta-intercalated cell,collecting duct cell
+kidney collecting duct principal cell,collecting duct cell
+kidney collecting duct intercalated cell,collecting duct cell
+kidney collecting duct alpha-intercalated cell,collecting duct cell
+podocyte,podocyte
+keratinocyte,keratinocyte
+basal keratinocyte,keratinocyte
+suprabasal keratinocyte,keratinocyte
+stem cell of epidermis,keratinocyte
+basal cell of epidermis,keratinocyte
+melanocyte,melanocyte
+AT1,alveolar type 1
+AT1 cell,alveolar type 1
+alveolar type 1,alveolar type 1
+alveolar type 1 cell,alveolar type 1
+alveolar type I cell,alveolar type 1
+type I pneumocyte,alveolar type 1
+pulmonary alveolar type 1 cell,alveolar type 1
+AT2,alveolar type 2
+AT2 cell,alveolar type 2
+alveolar type 2,alveolar type 2
+alveolar type 2 cell,alveolar type 2
+alveolar type II cell,alveolar type 2
+type II pneumocyte,alveolar type 2
+pulmonary alveolar type 2 cell,alveolar type 2
+club cell,airway secretory cell
+airway secretory cell,airway secretory cell
+respiratory secretory cell,airway secretory cell
+lung secretory cell,airway secretory cell
+lung goblet cell,airway secretory cell
+tracheal goblet cell,airway secretory cell
+bronchial goblet cell,airway secretory cell
+nasal mucosa goblet cell,airway secretory cell
+respiratory tract goblet cell,airway secretory cell
+airway ciliated cell,airway ciliated cell
+respiratory ciliated cell,airway ciliated cell
+lung ciliated cell,airway ciliated cell
+lung multiciliated epithelial cell,airway ciliated cell
+enterocyte,enterocyte
+colonocyte,enterocyte
+mature enterocyte,enterocyte
+enterocyte of epithelium of small intestine,enterocyte
+enterocyte of epithelium of large intestine,enterocyte
+BEST4+ enterocyte,enterocyte
+enterocyte of epithelium proper of ileum,enterocyte
+intestinal stem cell,intestinal stem cell
+enteric stem cell,intestinal stem cell
+transit amplifying cell of small intestine,intestinal stem cell
+transit amplifying cell of large intestine,intestinal stem cell
+intestinal crypt stem cell,intestinal stem cell
+intestinal crypt stem cell of small intestine,intestinal stem cell
+intestinal crypt stem cell of colon,intestinal stem cell
+transit amplifying cell of colon,intestinal stem cell
+goblet,goblet cell
+goblet cell,goblet cell
+intestine goblet cell,goblet cell
+colon goblet cell,goblet cell
+small intestine goblet cell,goblet cell
+enteroendocrine,enteroendocrine cell
+enteroendocrine cell,enteroendocrine cell
+intestinal enteroendocrine cell,enteroendocrine cell
+enteroendocrine cell of colon,enteroendocrine cell
+enteroendocrine cell of small intestine,enteroendocrine cell
+type L enteroendocrine cell,enteroendocrine cell
+rod,rod photoreceptor
+rod photoreceptor,rod photoreceptor
+rod photoreceptor cell,rod photoreceptor
+retinal rod cell,rod photoreceptor
+cone,cone photoreceptor
+cone photoreceptor,cone photoreceptor
+cone photoreceptor cell,cone photoreceptor
+retinal cone cell,cone photoreceptor
+S cone cell,cone photoreceptor
+retinal bipolar cell,retinal bipolar cell
+retinal bipolar neuron,retinal bipolar cell
+rod bipolar cell,retinal bipolar cell
+cone bipolar cell,retinal bipolar cell
+ON-bipolar cell,retinal bipolar cell
+OFF-bipolar cell,retinal bipolar cell
+amacrine cell,amacrine cell
+retinal amacrine cell,amacrine cell
+glycinergic amacrine cell,amacrine cell
+GABAergic amacrine cell,amacrine cell
+retinal horizontal cell,retinal horizontal cell
+retina horizontal cell,retinal horizontal cell
+retinal ganglion cell,retinal ganglion cell
+OFF parasol ganglion cell,retinal ganglion cell
+ON parasol ganglion cell,retinal ganglion cell
+astrocyte,astrocyte/Müller glia
+Müller glia,astrocyte/Müller glia
+Muller glia,astrocyte/Müller glia
+Mueller cell,astrocyte/Müller glia
+Muller cell,astrocyte/Müller glia
+macroglial cell,astrocyte/Müller glia
+astrocyte/Müller glia,astrocyte/Müller glia
+astrocyte of the cerebral cortex,astrocyte/Müller glia
+mature astrocyte,astrocyte/Müller glia
+neuron,neuron
+excitatory neuron,neuron
+inhibitory neuron,neuron
+caudal ganglionic eminence derived interneuron,neuron
+pvalb chandelier GABAergic interneuron,neuron
+intratelencephalic-projecting glutamatergic cortical neuron,neuron
+medial ganglionic eminence derived interneuron,neuron
+Lamp5 Lhx6 neuron,neuron
+cerebral cortex neuron,neuron
+near-projecting glutamatergic cortical neuron,neuron
+sst chodl GABAergic interneuron,neuron
+amygdala excitatory neuron,neuron
+cerebellar granule cell,neuron
+medium spiny neuron,neuron
+eccentric medium spiny neuron,neuron
+glutamatergic neuron,neuron
+hippocampal CA1-3 neuron,neuron
+sst GABAergic interneuron,neuron
+pvalb GABAergic interneuron,neuron
+thalamic excitatory neuron,neuron
+lamp5 GABAergic interneuron,neuron
+GABAergic neuron,neuron
+cerebellar inhibitory GABAergic interneuron,neuron
+L2/3-6 intratelencephalic projecting glutamatergic neuron,neuron
+VIP GABAergic interneuron,neuron
+L5 extratelencephalic projecting glutamatergic cortical neuron,neuron
+Purkinje cell,neuron
+unipolar brush cell,neuron
+L6b glutamatergic cortical neuron,neuron
+sncg GABAergic interneuron,neuron
+dentate gyrus granule cell,neuron
+corticothalamic-projecting glutamatergic cortical neuron,neuron
+L2/3 intratelencephalic projecting glutamatergic neuron,neuron
+L6 corticothalamic-projecting glutamatergic cortical neuron,neuron
+GABAergic interneuron,neuron
+L5/6 near-projecting glutamatergic neuron,neuron
+L6 intratelencephalic projecting glutamatergic neuron,neuron
+cerebral cortex GABAergic interneuron,neuron
+direct pathway medium spiny neuron,neuron
+indirect pathway medium spiny neuron,neuron
+L6b glutamatergic neuron of the primary motor cortex,neuron
+medial ganglionic eminence derived GABAergic interneuron,neuron
+interneuron,neuron
+Ex neuron,neuron
+In neuron,neuron
+Schwann cell,Schwann cell
+myelinating Schwann cell,Schwann cell
+non-myelinating Schwann cell,Schwann cell
+prostate luminal cell,prostate luminal cell
+luminal cell of prostate epithelium,prostate luminal cell
+oligodendrocyte,oligodendrocyte
+oligo,oligodendrocyte
+ODC,oligodendrocyte
+oligodendrocyte precursor cell,oligodendrocyte precursor cell
+OPC,oligodendrocyte precursor cell
+oligodendrocyte progenitor cell,oligodendrocyte precursor cell
