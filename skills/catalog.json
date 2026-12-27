@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_by": "scripts/generate_catalog.py",
-  "skill_count": 112,
+  "skill_count": 113,
   "galaxy_tool_count": 8182,
   "skills": [
     {
@@ -4417,6 +4417,49 @@
       "license": "MIT",
       "model_license": "",
       "data_license": ""
+    },
+    {
+      "name": "scrna-label-audit",
+      "cli_alias": null,
+      "description": "Checks whether existing single-cell cluster labels fit their marker genes and lists the ones to look at again. Human data, broad cell types, no relabelling.",
+      "version": "0.1.0",
+      "status": "planned",
+      "maturity_tier": "tested",
+      "maturity_evidence": {
+        "has_skill_md": true,
+        "has_script": true,
+        "has_tests": true,
+        "has_demo": true,
+        "cli_registered": false,
+        "benchmark_validated": false
+      },
+      "has_script": true,
+      "has_tests": true,
+      "has_demo": true,
+      "demo_command": "python skills/scrna-label-audit/scrna_label_audit.py --demo",
+      "dependencies": [
+        "python>=3.12",
+        "anndata>=0.13",
+        "pandas>=3.1.1",
+        "scipy>=1.18.1"
+      ],
+      "tags": [
+        "scrna",
+        "cell-type-annotation",
+        "quality-control",
+        "marker-genes"
+      ],
+      "trigger_keywords": [
+        "check cell type labels",
+        "verify cluster annotations",
+        "are my cell type labels right",
+        "audit cell type annotation",
+        "mislabelled clusters"
+      ],
+      "chaining_partners": [],
+      "license": "MIT",
+      "model_license": "",
+      "data_license": "CC-BY-4.0"
     },
     {
       "name": "scrna-orchestrator",

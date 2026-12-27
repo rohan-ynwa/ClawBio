@@ -1,0 +1,7 @@
+cluster,simulated_type,label
+0,T/NK cell,T cells
+1,B cell,B cells
+2,myeloid cell,Monocytes
+3,myeloid cell,B cells
+4,platelet/megakaryocyte,T cells
+5,B cell,Cluster 5 cells

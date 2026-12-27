@@ -2373,6 +2373,26 @@
       ]
     },
     {
+      "name": "scrna-label-audit",
+      "slug": "scrna-label-audit",
+      "license": "MIT",
+      "description": "Checks whether existing single-cell cluster labels fit their marker genes and lists the ones to look at again. Human data, broad cell types, no relabelling.",
+      "version": "0.1.0",
+      "trigger_keywords": [
+        "check cell type labels",
+        "verify cluster annotations",
+        "are my cell type labels right",
+        "audit cell type annotation",
+        "mislabelled clusters"
+      ],
+      "tags": [
+        "scrna",
+        "cell-type-annotation",
+        "quality-control",
+        "marker-genes"
+      ]
+    },
+    {
       "name": "scrna-orchestrator",
       "slug": "scrna-orchestrator",
       "license": "MIT",
